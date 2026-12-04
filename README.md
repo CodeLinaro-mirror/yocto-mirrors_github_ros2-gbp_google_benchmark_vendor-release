@@ -1,3 +1,26 @@
+## google_benchmark_vendor (rolling) - 0.8.1-1
+
+The packages in the `google_benchmark_vendor` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling --track rolling google_benchmark_vendor` on `Fri, 04 Dec 2026 13:04:53 -0000`
+
+The `google_benchmark_vendor` package was released.
+
+Version of package(s) in repository `google_benchmark_vendor`:
+
+- upstream repository: https://github.com/ament/google_benchmark_vendor.git
+- release repository: https://github.com/ros2-gbp/google_benchmark_vendor-release.git
+- rosdistro version: `0.8.0-1`
+- old version: `0.8.0-1`
+- new version: `0.8.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## google_benchmark_vendor (rolling) - 0.8.0-1
 
 The packages in the `google_benchmark_vendor` repository were released into the `rolling` distro by running `/usr/local/google/home/sloretz/projects/lyrical/env3/bin/bloom-release -r rolling -t rolling google_benchmark_vendor` on `Tue, 05 May 2026 17:27:48 -0000`
